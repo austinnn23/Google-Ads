@@ -1,2 +1,2 @@
 # Google-Ads
-Self storage ads
+Self-storage ads
